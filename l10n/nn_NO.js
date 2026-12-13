@@ -6,6 +6,8 @@ OC.L10N.register(
     "Invalid file path supplied." : "Ugyldig stig oppgjett.",
     "The file is locked." : "Fila er låst.",
     "An internal server error occurred." : "Det oppstod ein intern tenarfeil.",
+    "Insufficient permissions" : "Manglande løyve",
+    "File path not supplied" : "Filstigen er ikkje oppgitt",
     "An error occurred!" : "Det oppstod ein feil.",
     "Cancel" : "Avbryt",
     "Save" : "Lagre"
