@@ -19,7 +19,7 @@ OC.L10N.register(
     "Link.URL" : "Link.URL",
     "Link.webloc" : "Link.webloc",
     "You are about to visit:" : "您即將造訪：",
-    "Saving failed!" : "儲存失敗",
+    "Saving failed!" : "儲存失敗！",
     "This link-file doesn't seem to be valid. – You can fix this by editing the file." : "此連結檔案似乎是無效的。您可以透過編輯檔案來修復這個問題。",
     "A slight problem" : "小問題",
     "Cancel" : "取消",
