@@ -6,7 +6,7 @@
     "The file is locked." : "El fitxer està blocat.",
     "An internal server error occurred." : "S'ha produït un error intern del servidor.",
     "You can not write to a folder" : "No podeu escriure a una carpeta",
-    "Cannot save file as it has been modified since opening" : "No és possible desar el fitxer perquè ha estat modificat després de obrir-se",
+    "Cannot save file as it has been modified since opening" : "No es pot desar el fitxer perquè s'ha modificat després d'obrir-lo",
     "Insufficient permissions" : "Permisos insuficients",
     "File path not supplied" : "No s'ha proporcionat la ruta del fitxer",
     "File mtime not supplied" : "No s'ha proporcionat l'hora de modificació del fitxer",
