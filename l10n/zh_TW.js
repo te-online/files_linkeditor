@@ -1,7 +1,7 @@
 OC.L10N.register(
     "files_linkeditor",
     {
-    "You can not open a folder" : "你無法打開文件夾",
+    "You can not open a folder" : "您無法開啟資料夾",
     "This file is too big to be opened. Please download the file instead." : "這個檔案太大以致於無法開啟，請您下載此檔案代替線上開啟",
     "Cannot read the file." : "無法讀取檔案。",
     "Invalid file path supplied." : "提供了無效的檔案路徑。",
