@@ -12,7 +12,7 @@ OC.L10N.register(
     "Insufficient permissions" : "Onvoldoende rechten",
     "File path not supplied" : "Bestandspad niet opgegeven",
     "File mtime not supplied" : "Tijdstempel bestand niet opgegeven",
-    "An error occurred!" : "Er trad een fout op!",
+    "An error occurred!" : "Er is een fout opgetreden!",
     "Edit link" : "Link bewerken",
     "View link" : "Link bekijken",
     "New link" : "Nieuwe link",
